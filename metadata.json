@@ -1,0 +1,6 @@
+{
+  "name": "Mardan Citizen Portal",
+  "description": "Multi-tenant e-governance and grievance redressal platform for the citizens of Mardan, featuring citizen services, officer boards, simulated metrics, and an AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
